@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -48,7 +48,7 @@
       </div>
       <ul class="hero-stats">
         <li><strong>120+</strong><span>systems retrofitted in the field</span></li>
-        <li><strong>15+</strong><span>VC80000 chiller installs worldwide</span></li>
+        <li><strong>15+</strong><span>VC80000 chiller installs</span></li>
         <li><strong>CSWA</strong><span>SolidWorks certified</span></li>
       </ul>
     </div>
@@ -59,7 +59,7 @@
     <!-- ABOUT -->
     <section id="about" class="section">
       <div class="container narrow">
-        <h2 class="section-title"><span>01</span>About Me</h2>
+        <h2 class="section-title">About Me</h2>
         <p class="lead">
           I'm a Senior Hardware Engineer specializing in mechanical design, CAD, and product development.
           My experience spans concept generation, detailed design, tolerance analysis, and manufacturing support.
@@ -72,7 +72,7 @@
     <!-- TIMELINE -->
     <section id="timeline" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span>02</span>Career Timeline</h2>
+        <h2 class="section-title">Career Timeline</h2>
         <ol class="timeline">
           <li class="timeline-item">
             <span class="timeline-dot"></span>
@@ -105,7 +105,7 @@
     <!-- SKILLS -->
     <section id="skills" class="section">
       <div class="container">
-        <h2 class="section-title"><span>03</span>Technical Skills</h2>
+        <h2 class="section-title">Technical Skills</h2>
         <div class="skills-grid">
           <div class="skills-group">
             <h3><i class="fas fa-gears"></i> Mechanical &amp; Hardware</h3>
@@ -161,7 +161,7 @@
     <!-- PROJECTS -->
     <section id="projects" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span>04</span>Project Overview</h2>
+        <h2 class="section-title">Project Overview</h2>
         <div class="project-grid">
           <a class="project-card" href="#cs-chiller">
             <div class="project-media"><img src="images/VC80000.png" alt="Ricoh Pro VC80000" loading="lazy"></div>
@@ -186,16 +186,16 @@
             <div class="project-body">
               <span class="tag">Facilities · AutoCAD LT</span>
               <h3>Ricoh Pro Z75 Lab Space Integration Study</h3>
-              <p>An AutoCAD LT model fitting a new press within tight existing structural constraints in Ricoh's lab spaces.</p>
+              <p>A measured, modeled, and taped-out fit study that showed a new press would not meet lab clearance requirements, stopping a costly install before it started.</p>
               <span class="read-more">Read case study <i class="fas fa-arrow-right"></i></span>
             </div>
           </a>
           <a class="project-card" href="#cs-launcher">
             <div class="project-media"><img src="images/Qlplus.png" alt="CAD model of the disc launcher assembly" loading="lazy"></div>
             <div class="project-body">
-              <span class="tag">Assistive tech · QL+</span>
+              <span class="tag">Capstone · Systems &amp; test</span>
               <h3>Wheelchair-Compatible Motorized Disc Launcher</h3>
-              <p>A QL+ sponsored project designed and tested in SolidWorks.</p>
+              <p>CU Boulder senior design capstone (2023) sponsored by QL+: a hands-free, wheelchair-mounted flywheel launcher that throws a disc 60 yards.</p>
               <span class="read-more">Read case study <i class="fas fa-arrow-right"></i></span>
             </div>
           </a>
@@ -206,7 +206,7 @@
     <!-- CASE STUDIES -->
     <section id="case-studies" class="section">
       <div class="container">
-        <h2 class="section-title"><span>05</span>Case Studies</h2>
+        <h2 class="section-title">Case Studies</h2>
 
         <!-- Flagship -->
         <article class="case-study flagship" id="cs-chiller">
@@ -222,12 +222,15 @@
 
           <div class="cs-block">
             <h4>Problem Statement</h4>
-            <p>The Pro VC80000's printhead cooling required external chilling via an SMC chiller, split between two side printhead units. Improper flow or misalignment could lead to overheating, reduced print quality, or service failures.</p>
+            <p>The Pro VC80000 needs external chilling to keep printheads within temperature on both print engines (side 1 and side 2). Customers could choose a small chiller for each side or one larger shared chiller. The shared option was cheaper, but it needed a way to split one chiller's flow evenly between two engines on an existing machine frame.</p>
           </div>
 
-          <figure class="cs-figure">
-            <img src="images/Isoview.png" alt="Isometric CAD view of the chiller plumbing assembly" loading="lazy">
-          </figure>
+          <div class="cs-strip">
+            <figure><img src="images/Isoview.png" alt="Isometric CAD view of the chiller plumbing assembly" loading="lazy"></figure>
+            <figure><img src="images/ChillerConfigNew2.png" alt="Chiller configuration CAD layout" loading="lazy"></figure>
+            <figure><img src="images/OverheadVC80.png" alt="Overhead CAD view of the VC80000 plumbing" loading="lazy"></figure>
+          </div>
+
 
           <div class="cs-columns">
             <div class="cs-block">
@@ -249,16 +252,13 @@
             </div>
           </div>
 
-          <figure class="cs-figure">
-            <img src="images/ChillerConfigNew2.png" alt="Chiller configuration CAD layout" loading="lazy">
-          </figure>
-
           <div class="cs-columns">
             <div class="cs-block">
               <h4>Key Decisions</h4>
               <ul>
-                <li><strong>Routing:</strong> side-by-side split to minimize bends and maintain flow</li>
-                <li><strong>Materials:</strong> corrosion-resistant tubing for longevity</li>
+                <li><strong>Split-flow manifold:</strong> divides a single SMC chiller's output between both engines, keeping printheads below a 27 °C target that can be adjusted for print quality</li>
+                <li><strong>Retrofit-friendly:</strong> uses existing frame features and connections, with no changes to the core machine</li>
+                <li><strong>Materials:</strong> corrosion-resistant tubing and fittings for long-term reliability</li>
               </ul>
             </div>
             <div class="cs-block">
@@ -271,24 +271,21 @@
             </div>
           </div>
 
-          <figure class="cs-figure">
-            <img src="images/OverheadVC80.png" alt="Overhead CAD view of the VC80000 plumbing" loading="lazy">
-          </figure>
-
           <div class="cs-columns">
             <div class="cs-block">
               <h4>Manufacturing &amp; Deployment</h4>
               <ul>
                 <li>Detailed CAD drawings for service technicians</li>
-                <li>Standardized installation guide distributed globally</li>
+                <li>Standardized installation guide for field technicians</li>
                 <li>Vendor-reviewed for quality assurance</li>
               </ul>
             </div>
             <div class="cs-block results">
               <h4>Results &amp; Impact</h4>
               <ul>
-                <li>Deployed across 15+ Pro VC80000 systems worldwide, with more on the way</li>
-                <li>Increased uptime and consistent print quality</li>
+                <li>Made the lower-cost shared-chiller configuration possible, with one chiller serving both engines</li>
+                <li>Field build and install time cut from a full day to 2–3 hours through design and procedure iterations</li>
+                <li>Installed on 15+ Pro VC80000 systems across North America, with installs ongoing</li>
               </ul>
             </div>
           </div>
@@ -309,11 +306,11 @@
               <img src="images/ElectronicsBracket.png" alt="CAD model of electronics bracket" loading="lazy">
             </div>
             <dl class="cs-facts">
-              <dt>Context</dt><dd>High-speed continuous-forms inkjet printer deployed globally.</dd>
-              <dt>Problem</dt><dd>Condensation accumulated on the underside of the printhead array, causing production quality issues.</dd>
-              <dt>Constraint</dt><dd>Retrofit-only solution with no printer downtime and compatibility across existing field installations.</dd>
-              <dt>Decision</dt><dd>Designed a custom heater and control circuit that adheres to the underside of each printhead array and holds a consistent temperature throughout a production run, fitting inside existing electronics boxes and wiring looms with very limited space.</dd>
-              <dt>Impact</dt><dd>Built as a custom request to help multiple customers meet contract obligations on tight deadlines. The heater vastly improved their results and allowed them to meet those deadlines.</dd>
+              <dt>Context</dt><dd>High-speed continuous-forms inkjet press in production at customer sites.</dd>
+              <dt>Problem</dt><dd>When running 9 pt stock, condensation formed on the underside of the printhead array and began dripping onto the print after about 30 minutes, ruining job quality. Both affected customers had contract deadlines at risk.</dd>
+              <dt>Constraint</dt><dd>Retrofit only. For safety reasons the solution could not draw power or logic from the printer, so it had to run fully standalone while fitting inside existing electronics enclosures and wiring looms.</dd>
+              <dt>Decision</dt><dd>Designed, built, and tested a standalone heater system end to end. It runs from a standard 120 V AC outlet: the PID controller operates on AC and switches 24 V DC through a solid-state relay to silicone pad heaters bonded under each printhead array, holding 32–35 °C. I owned component selection, wiring diagrams, BOM, the custom sheet-metal control panel, and testing.</dd>
+              <dt>Impact</dt><dd>Eliminated condensation drip entirely, so customers can run 9 pt stock for as long as a job requires instead of failing at around 30 minutes. Went from customer request to first install in one month; installed on two customer machines, allowing both customers to meet their contract deadlines.</dd>
             </dl>
             <p class="confidential"><i class="fas fa-lock"></i> Detailed visuals omitted for confidentiality.</p>
           </article>
@@ -327,11 +324,11 @@
               <img src="images/Main%20Bracket.png" alt="CAD model of the misting mitigation bracket" loading="lazy">
             </div>
             <dl class="cs-facts">
-              <dt>Context</dt><dd>High-speed continuous-forms inkjet printer deployed globally.</dd>
-              <dt>Problem</dt><dd>Ink misting accumulated on electronics above the printheads, leading to long-term reliability issues.</dd>
-              <dt>Constraint</dt><dd>Retrofit-only solution with no printer downtime and compatibility across existing field installations.</dd>
-              <dt>Decision</dt><dd>Designed a bolt-on misting mitigation bracket using existing mounting features and service access zones.</dd>
-              <dt>Impact</dt><dd>Deployed across 120+ printers worldwide, significantly reducing electronics contamination in the field.</dd>
+              <dt>Context</dt><dd>High-speed continuous-forms inkjet press with a large installed base in the field.</dd>
+              <dt>Problem</dt><dd>Ink mist from the printheads built up on the electronics above them, leading to board failures, shorts, and extra cleaning and replacement visits.</dd>
+              <dt>Constraint</dt><dd>Field retrofit only, with no changes to the production design. The bracket had to fit a tight space above the printheads using existing mounting features while keeping service access clear.</dd>
+              <dt>Decision</dt><dd>Designed a sheet-metal shield bracket that mounts to existing features and blocks mist from reaching the electronics. I owned the design, drawings, vendor coordination, and initial testing.</dd>
+              <dt>Impact</dt><dd>Retrofitted across the full installed base of 120+ machines, reducing misting-related electronics issues.</dd>
             </dl>
             <p class="confidential"><i class="fas fa-lock"></i> Detailed visuals omitted for confidentiality.</p>
           </article>
@@ -345,29 +342,29 @@
               <img src="images/ProZ75.png" alt="AutoCAD model of the Z75 in the lab space" loading="lazy">
             </div>
             <dl class="cs-facts">
-              <dt>Context</dt><dd>Cut-sheet inkjet printer planned for an existing lab with multiple large-format machines.</dd>
-              <dt>Problem</dt><dd>It was unclear whether the Z75 could be installed without interfering with two existing printers and required service clearances.</dd>
-              <dt>Constraint</dt><dd>Layout had to respect fixed room geometry, existing equipment footprints, and access zones without relocating current machines.</dd>
-              <dt>Decision</dt><dd>Modeled the Z75 and surrounding lab space in AutoCAD LT to evaluate fit, clearances, and service access before installation.</dd>
-              <dt>Impact</dt><dd>Enabled confident installation planning, avoiding late-stage layout changes and minimizing disruption to lab operations.</dd>
+              <dt>Context</dt><dd>Ricoh planned to install a Pro Z75 cut-sheet inkjet press in an existing lab alongside two large-format printers, targeting 2028.</dd>
+              <dt>Problem</dt><dd>Management needed to know whether the Z75 would fit with all required service clearances before committing to a costly, time-intensive installation of precision equipment.</dd>
+              <dt>Constraint</dt><dd>Fixed room geometry, existing equipment footprints, and required access zones, without relocating current machines.</dd>
+              <dt>Decision</dt><dd>Measured the lab myself, modeled the room and the Z75 from manufacturer specs in AutoCAD LT, then taped out the footprint on the lab floor to verify the model in real space. Delivered the study to management within a one-month deadline.</dd>
+              <dt>Impact</dt><dd>Showed the Z75 could not meet clearance requirements in the available space. After I presented and defended the findings, management paused the project, avoiding a costly installation before any equipment, rigging, or lab downtime was committed.</dd>
             </dl>
             <p class="confidential"><i class="fas fa-lock"></i> Detailed visuals omitted for confidentiality.</p>
           </article>
 
           <article class="case-study mini" id="cs-launcher">
             <header class="cs-header">
-              <span class="cs-label">Mini Case Study</span>
+              <span class="cs-label">Mini Case Study · Senior Design Capstone, CU Boulder 2023 · Sponsored by QL+</span>
               <h3>Wheelchair-Compatible Motorized Disc Launcher</h3>
             </header>
             <div class="cs-gallery single">
               <img src="images/wheelchairexp.png" alt="Diagram of how the disc launcher works" loading="lazy">
             </div>
             <dl class="cs-facts">
-              <dt>Context</dt><dd>Sponsored assistive-technology project enabling accessible recreational disc launching for wheelchair users.</dd>
-              <dt>Problem</dt><dd>Existing disc launchers required standing operation and lacked adjustability for users with limited mobility.</dd>
-              <dt>Constraint</dt><dd>Fully operable from a seated position, portable, and built from safe, readily manufacturable components.</dd>
-              <dt>Decision</dt><dd>Designed and prototyped a motorized launching mechanism in SolidWorks, iterating on geometry and controls for one-handed operation and adjustable launch parameters.</dd>
-              <dt>Impact</dt><dd>Delivered a functional prototype that expanded accessibility for wheelchair users while meeting sponsor performance and safety requirements.</dd>
+              <dt>Context</dt><dd>Six-person senior design capstone team building an assistive device for QL+ (Quality of Life Plus) so wheelchair users can launch a disc independently.</dd>
+              <dt>Problem</dt><dd>Existing disc launchers require standing operation and hand control, which rules out many users with limited mobility.</dd>
+              <dt>Constraint</dt><dd>Operable hands-free from a seated position, mounted to a wheelchair, and built from safe, readily manufacturable components.</dd>
+              <dt>Decision</dt><dd>The team developed a single-flywheel launcher that drives the disc along a semicircular guide arc. The user controls launch speed hands-free with head-pressed buttons, while a helper sets launch angle. As systems and test engineer, I owned integration and the test plan, and contributed CAD and manufacturing.</dd>
+              <dt>Impact</dt><dd>The final prototype launched a disc 60 yards. It was presented at a university-wide engineering expo, then donated to a hospital that specializes in adaptive equipment.</dd>
             </dl>
           </article>
 
@@ -378,7 +375,7 @@
     <!-- CONTACT -->
     <section id="contact" class="section section-dark">
       <div class="container narrow center">
-        <h2 class="section-title light"><span>06</span>Contact</h2>
+        <h2 class="section-title light">Contact</h2>
         <p class="lead">Open to conversations about mechanical and hardware engineering roles.</p>
         <div class="contact-links">
           <a href="mailto:maxwelljhigdon@gmail.com" class="contact-card">
